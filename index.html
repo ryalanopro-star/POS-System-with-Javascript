@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanteen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-text">
+          <span class="logo-title">Kanteen</span>
+          <span class="logo-sub">Street Food Canteen</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-layout">
+
+    <aside class="menu-board">
+      <div class="board-header">
+        <h2>Today's Menu</h2>
+      </div>
+      <ul class="menu-list" id="menuList">
+      </ul>
+      </div>
+    </aside>
+
+    <section class="order-panel">
+      <div class="panel-header">
+        <h2>Your Order</h2>
+        <span class="order-count" id="orderCount">1 item</span>
+      </div>
+
+      <div class="order-rows" id="orderRows">
+      </div>
+
+      <button class="btn-add" id="btnAdd">
+        <span class="btn-add-icon">+</span>
+        Add a Food Item
+      </button>
+
+      <div class="divider"></div>
+
+      <div class="summary-section">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span id="subtotalDisplay">₱0.00</span>
+        </div>
+        <div class="summary-line summary-total">
+          <span>Total</span>
+          <span id="totalDisplay">₱0.00</span>
+        </div>
+      </div>
+
+      <div class="cash-section">
+        <label for="cashInput" class="cash-label">Cash Payment (₱)</label>
+        <div class="cash-input-wrap">
+          <span class="peso-sign">₱</span>
+          <input type="number" id="cashInput" class="cash-input" placeholder="0.00" min="0" step="0.01" />
+        </div>
+        <div class="change-display" id="changeDisplay">
+          <span class="change-label">Change</span>
+          <span class="change-amount" id="changeAmount">—</span>
+        </div>
+      </div>
+
+      <button class="btn-pay" id="btnPay">
+        Pay Now
+      </button>
+    </section>
+
+  </main>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="receiptModal">
+      <div class="modal-header">
+        <span class="modal-icon">✓</span>
+        <h3>Order Confirmed</h3>
+        <p>Thank you for dining at Kanteen</p>
+      </div>
+      <div class="receipt-body" id="receiptBody">
+      </div>
+      <button class="btn-close-modal" id="btnCloseModal">Close & New Order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
